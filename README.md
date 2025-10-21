@@ -51,6 +51,12 @@ Thevenin’s equivalent circuit
 <img width="313" height="164" alt="image" src="https://github.com/user-attachments/assets/2de70f30-9d20-46c2-a05d-2cf793137885" />
 
 
+**OBSERVATION**
+
+
+<img width="836" height="972" alt="image" src="https://github.com/user-attachments/assets/60bffb13-c076-48ae-b324-b69cdba19b16" />
+
+
 **PROCEDURE:**
 
 1.	Make the connections as per the Circuit Diagram:1
@@ -78,3 +84,16 @@ Thevenin’s equivalent circuit
     Norton’s Theorem IL = IN * RN / ( RN + RL )
 
 13.	Theoretically verify the Norton’s theorem.
+
+
+**CALCULATION**
+
+
+<img width="720" height="1108" alt="image" src="https://github.com/user-attachments/assets/1f776b8d-1f42-4a6c-9340-68f07476766c" />
+
+<img width="772" height="526" alt="image" src="https://github.com/user-attachments/assets/d473f389-576b-4210-ba92-aed03f7c5c47" />
+
+**RESULT**
+
+
+<img width="709" height="576" alt="image" src="https://github.com/user-attachments/assets/865ed4e3-014b-4d45-aba7-b2eece71d378" />
